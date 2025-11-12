@@ -1,0 +1,15 @@
+sports-deal-tracker/
+├─ app.py # Streamlit app entry
+├─ requirements.txt # Python deps
+├─ README.md # Usage & roadmap
+├─ data/
+│ ├─ sample_deals.csv # Seed dataset (you can replace)
+│ └─ lookups/
+│ └─ categories.csv # Optional mapping tables
+├─ src/
+│ ├─ __init__.py
+│ ├─ data_loader.py # Loading/validation helpers
+│ ├─ charts.py # Plot functions
+│ ├─ export.py # Excel/PPT exporters (MVP Excel)
+│ └─ utils.py # Misc helpers (currency, dates)
+└─ .gitignore
